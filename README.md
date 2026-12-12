@@ -55,3 +55,7 @@ compose/
   prod/       production stack, versions and encrypted secrets
 host/         one-time preparation of a Debian host for rootless Docker
 ```
+
+## Licence
+
+Released under the [MIT licence](LICENSE).
